@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order - Bruno's Pizzeria</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <a href="#maincontent" class="skip-link">Skip to main content</a>
+
+    <header>
+        <h1>Bruno's Pizzeria</h1>
+        <p>Fresh pizza made daily</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a class="active" href="order.html">Order</a></li>
+            <li><a href="features.html">Features</a></li>
+        </ul>
+    </nav>
+
+    <main id="maincontent">
+
+        <article>
+            <section>
+                <h2>Place an Order</h2>
+
+                <form id="orderForm">
+
+                    <p>
+                        Order Type:<br>
+                        <input type="radio" id="delivery" name="orderType" value="Delivery">
+                        <label for="delivery">Delivery</label>
+
+                        <input type="radio" id="pickup" name="orderType" value="Pick-up">
+                        <label for="pickup">Pick-up</label>
+                    </p>
+
+                    <p>
+                        <label for="deliveryAddress">Delivery Address:</label><br>
+                        <input type="text" id="deliveryAddress" name="deliveryAddress">
+                    </p>
+
+                    <p>
+                        <label for="billingAddress">Billing Address:</label><br>
+                        <input type="text" id="billingAddress" name="billingAddress">
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="sameAddress" name="sameAddress">
+                        <label for="sameAddress">Same as delivery address</label>
+                    </p>
+
+                    <p>
+                        <label for="contactNumber">Contact Number:</label><br>
+                        <input type="text" id="contactNumber" name="contactNumber">
+                    </p>
+
+                    <p>
+                        <label for="receiptEmail">Email for Receipt:</label><br>
+                        <input type="email" id="receiptEmail" name="receiptEmail">
+                    </p>
+
+                    <p>
+                        <label for="pizzaChoice">Choose Pizza:</label><br>
+                        <select id="pizzaChoice" name="pizzaChoice">
+                            <option value="">Select Pizza</option>
+                            <option>Margherita Pizza</option>
+                            <option>Pepperoni Pizza</option>
+                            <option>Vegetarian Pizza</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        Payment Method:<br>
+                        <input type="radio" id="payPickup" name="payment" value="Pay on pick-up">
+                        <label for="payPickup">Pay on pick-up</label>
+
+                        <input type="radio" id="payOnline" name="payment" value="Pay online">
+                        <label for="payOnline">Pay online</label>
+                    </p>
+
+                    <p>
+                        <label for="cardType">Credit Card Type:</label><br>
+                        <select id="cardType" name="cardType">
+                            <option value="">Select Card Type</option>
+                            <option value="visa">Visa</option>
+                            <option value="mastercard">Mastercard</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="cardNumber">Credit Card Number:</label><br>
+                        <input type="text" id="cardNumber" name="cardNumber">
+                    </p>
+
+                    <p>
+                        <input type="submit" value="Place Order">
+                    </p>
+
+                </form>
+            </section>
+        </article>
+
+        <aside>
+            <h2>Ordering Online</h2>
+            <p>
+                Customers can order pizza for delivery or pick up using Brunos online ordering form.
+            </p>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Brunos Pizzeria</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Brunos Pizzeria</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <a href="#maincontent" class="skip-link">Skip to main content</a>
+
+    <header>
+        <h1>Brunos Pizzeria</h1>
+        <p>Fresh pizza made daily</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="register.html">Register</a></li>
+            <li><a href="order.html">Order</a></li>
+            <li><a href="features.html">Features</a></li>
+        </ul>
+    </nav>
+
+    <main id="maincontent">
+
+        <section>
+
+            <h2>Create an Account</h2>
+
+            <form id="registerForm">
+
+                <p>
+                    <label for="username">Username:</label><br>
+                    <input type="text" id="username" name="username">
+                </p>
+
+                <p>
+                    <label for="password">Password:</label><br>
+                    <input type="password" id="password" name="password">
+                </p>
+
+                <p>
+                    Gender:
+                    <br>
+                    <input type="radio" id="male" name="gender" value="Male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+                </p>
+
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email">
+                </p>
+
+                <p>
+                    Favourite Pizza:
+                    <br>
+                    <input type="checkbox" id="margherita" name="pizza">
+                    <label for="margherita">Margherita</label>
+
+                    <input type="checkbox" id="pepperoni" name="pizza">
+                    <label for="pepperoni">Pepperoni</label>
+
+                    <input type="checkbox" id="vegetarian" name="pizza">
+                    <label for="vegetarian">Vegetarian</label>
+                </p>
+
+                <p>
+                    <label for="state">State:</label><br>
+                    <select id="state" name="state">
+                        <option value="">Select State</option>
+                        <option>Victoria</option>
+                        <option>Queensland</option>
+                        <option>New South Wales</option>
+                        <option>South Australia</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="address">Address:</label><br>
+                    <input type="text" id="address" name="address">
+                </p>
+
+                <p>
+                    <label for="postcode">Postcode:</label><br>
+                    <input type="text" id="postcode" name="postcode">
+                </p>
+
+                <p>
+                    <input type="submit" value="Register">
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bruno's Pizzeria</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
